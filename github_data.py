@@ -30,7 +30,7 @@ logger = logging.getLogger(__name__)
 GITHUB_USERNAME = os.getenv("GITHUB_USERNAME", "Navin-2305-dev")
 GITHUB_TOKEN = os.getenv("GITHUB_TOKEN", "")
 GITHUB_MAX_REPOS = int(os.getenv("GITHUB_MAX_REPOS", "20"))
-GITHUB_README_MAX_CHARS = int(os.getenv("GITHUB_README_MAX_CHARS", "1500"))
+GITHUB_README_MAX_CHARS = int(os.getenv("GITHUB_README_MAX_CHARS", "150000"))
 
 
 def _github_headers() -> dict:

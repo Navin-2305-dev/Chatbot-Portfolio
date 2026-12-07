@@ -49,7 +49,7 @@ logger = logging.getLogger(__name__)
 
 # ── Configuration ─────────────────────────────────────────────────────────────
 
-COLLECTION_NAME = os.getenv("QDRANT_COLLECTION_NAME", "navin_portfolio")
+COLLECTION_NAME = os.getenv("QDRANT_COLLECTION_NAME", "Portfolio")
 RESUME_PATH = os.getenv("RESUME_PATH", "Uploads/Navin - Software_resume.pdf")
 EMBEDDING_MODEL = os.getenv("GEMINI_EMBEDDING_MODEL", "gemini-embedding-2")
 VECTOR_DIMENSION = int(os.getenv("VECTOR_DIMENSION", "768"))
